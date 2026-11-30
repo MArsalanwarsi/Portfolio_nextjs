@@ -7,13 +7,17 @@ export default function StudioIntro() {
   const [open, setOpen] = useState(true);
 
   const dismiss = useCallback(() => {
-    window.scrollTo({ top: 0, left: 0, behavior: "instant" });
+    if (!window.location.hash) {
+      window.scrollTo({ top: 0, left: 0, behavior: "instant" });
+    }
     setOpen(false);
   }, []);
 
   useEffect(() => {
     if (!open) return;
-    window.scrollTo({ top: 0, left: 0, behavior: "instant" });
+    if (!window.location.hash) {
+      window.scrollTo({ top: 0, left: 0, behavior: "instant" });
+    }
     const motion = matchMedia("(prefers-reduced-motion: reduce)");
     const onKey = (event: KeyboardEvent) => {
       if (event.key === "Escape" || event.key === "Tab") dismiss();

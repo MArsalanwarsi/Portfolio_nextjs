@@ -2,6 +2,7 @@ import {
   DeferredResumeModal,
   DeferredShellFeatures,
 } from "@/components/DeferredOverlays";
+import StudioIntro from "@/components/StudioIntro";
 import AnimatedBackground from "@/components/AnimatedBackground";
 import Certificates from "@/components/Certificates";
 import Contact from "@/components/Contact";
@@ -21,6 +22,7 @@ import TechMarquee from "@/components/TechMarquee";
 export default function Home() {
   return (
     <PremiumMotion>
+      <StudioIntro />
       <DeferredShellFeatures />
       <AnimatedBackground />
       <Navbar />
