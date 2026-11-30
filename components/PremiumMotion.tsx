@@ -3,7 +3,7 @@
 import {
   LazyMotion,
   MotionConfig,
-  domMax,
+  domAnimation,
   m,
   useReducedMotion,
 } from "framer-motion";
@@ -17,6 +17,7 @@ type ScrollDirection = "down" | "up";
 
 let currentDirection: ScrollDirection = "down";
 let lastScrollY = 0;
+let hasReadScrollY = false;
 let scrollFrame = 0;
 let isListening = false;
 const directionListeners = new Set<() => void>();
@@ -33,6 +34,11 @@ function handleScrollDirection() {
   scrollFrame = window.requestAnimationFrame(() => {
     scrollFrame = 0;
     const nextScrollY = Math.max(0, window.scrollY);
+    if (!hasReadScrollY) {
+      hasReadScrollY = true;
+      lastScrollY = nextScrollY;
+      return;
+    }
     const delta = nextScrollY - lastScrollY;
 
     if (Math.abs(delta) > 6) {
@@ -53,7 +59,6 @@ function subscribeToScrollDirection(listener: () => void) {
 
   if (typeof window !== "undefined" && !isListening) {
     isListening = true;
-    lastScrollY = Math.max(0, window.scrollY);
     window.addEventListener("scroll", handleScrollDirection, { passive: true });
   }
 
@@ -114,7 +119,7 @@ interface PremiumMotionProps {
 
 export default function PremiumMotion({ children }: PremiumMotionProps) {
   return (
-    <LazyMotion features={domMax} strict>
+    <LazyMotion features={domAnimation} strict>
       <MotionConfig
         reducedMotion="user"
         transition={{ duration: 0.75, ease: landoEase }}

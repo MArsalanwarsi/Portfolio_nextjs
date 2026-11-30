@@ -21,7 +21,7 @@ export default function Footer() {
         </div>
         <div data-scroll-enter className={styles.footerColumns}>
           <div className={styles.footerIdentity}>
-            <a href="#home" className={styles.wordmark} aria-label={`${siteConfig.name}, home`}><span>Arsalan</span><strong>WARSI</strong></a>
+            <a href="#home" className={styles.wordmark} aria-label={`${siteConfig.name}, home`}><span>Arsalan</span>{" "}<strong>WARSI</strong></a>
             <p data-copyable>{siteConfig.role}<br />{siteConfig.location}</p>
           </div>
           <div className={styles.footerLinkGroup}>
@@ -32,7 +32,7 @@ export default function Footer() {
             <h3>Elsewhere</h3>
             <a href={siteConfig.github} target="_blank" rel="noopener noreferrer">GitHub <ArrowUpRight size={17} aria-hidden="true" /></a>
             <a href={siteConfig.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn <ArrowUpRight size={17} aria-hidden="true" /></a>
-            <ResumeButton>Résumé <ArrowUpRight size={17} aria-hidden="true" /></ResumeButton>
+            <ResumeButton ariaLabel="Résumé — open protected download terminal">Résumé <ArrowUpRight size={17} aria-hidden="true" /></ResumeButton>
           </div>
           <div className={`${styles.footerLinkGroup} ${styles.footerContact}`}>
             <h3>Say hello</h3>

@@ -280,8 +280,9 @@ export default function ProjectCarousel({ projects }: ProjectCarouselProps) {
           {projects.map((project, index) => {
             const offset = getDeckOffset(index, activeIndex, projects.length);
             const distance = Math.abs(offset);
-            const isVisible = distance <= 2;
+            const isVisible = distance <= 1;
             const isActive = offset === 0;
+            if (distance > 2) return null;
 
             return (
               <div
@@ -326,12 +327,12 @@ export default function ProjectCarousel({ projects }: ProjectCarouselProps) {
                   aria-hidden={!isActive}
                 >
                   <span data-scroll-enter className={styles.projectImage}>
-                    {project.images[0]?.src && <span className={styles.mainPreview}>
-                      <Image src={project.images[0].src} alt={project.images[0].alt} fill
+                    {isVisible && project.images[0]?.src && <span className={styles.mainPreview}>
+                      <Image src={project.images[0].src} alt={project.images[0].alt} fill loading="lazy" decoding="async"
                         sizes="(max-width: 760px) 86vw, 48vw" unoptimized={project.images[0].src.endsWith(".svg")} draggable={false} className={styles.previewImage} />
                     </span>}
-                    {project.images[1]?.src && <span className={styles.detailPreview}>
-                      <Image src={project.images[1].src} alt="" fill sizes="(max-width: 760px) 33vw, 19vw"
+                    {isVisible && project.images[1]?.src && <span className={styles.detailPreview}>
+                      <Image src={project.images[1].src} alt="" fill loading="lazy" decoding="async" sizes="(max-width: 760px) 33vw, 19vw"
                         unoptimized={project.images[1].src.endsWith(".svg")} draggable={false} className={styles.previewImage} />
                     </span>}
                   </span>
@@ -379,7 +380,6 @@ export default function ProjectCarousel({ projects }: ProjectCarouselProps) {
                   <button
                     type="button"
                     key={project.title}
-                    aria-label={`Open ${project.title} details`}
                     data-current={globalIndex === activeIndex}
                     onPointerEnter={(event) => {
                       if (event.pointerType === "mouse") setActiveIndex(globalIndex);
@@ -390,9 +390,10 @@ export default function ProjectCarousel({ projects }: ProjectCarouselProps) {
                       setSelectedProject(project);
                     }}
                   >
-                    <span>{String(globalIndex + 1).padStart(2, "0")}</span>
-                    <strong>{project.title}</strong>
+                    <span>{String(globalIndex + 1).padStart(2, "0")}</span>{" "}
+                    <strong>{project.title}</strong>{" "}
                     <small>{project.label}</small>
+                    <span className="sr-only"> — View case study details</span>
                     <ArrowUpRight size={16} aria-hidden="true" />
                   </button>
                 );
@@ -411,7 +412,7 @@ export default function ProjectCarousel({ projects }: ProjectCarouselProps) {
                   className={styles.paginationButton}
                   onClick={() => handlePageChange(currentPage - 1)}
                   disabled={currentPage === 0}
-                  aria-label="Previous page"
+                  aria-label="Prev page"
                 >
                   <ArrowLeft className="size-3.5" aria-hidden="true" />
                   <span>Prev</span>
@@ -427,7 +428,7 @@ export default function ProjectCarousel({ projects }: ProjectCarouselProps) {
                       )}
                       onClick={() => handlePageChange(pIdx)}
                       aria-current={currentPage === pIdx ? "page" : undefined}
-                      aria-label={`Go to page ${pIdx + 1}`}
+                      aria-label={`Page ${String(pIdx + 1).padStart(2, "0")}`}
                     >
                       {String(pIdx + 1).padStart(2, "0")}
                     </button>

@@ -22,23 +22,46 @@ export default function Skills3DOrbit({ chapters, children }: { chapters: Chapte
     if (!element) return;
     let mounted = true;
     let started = false;
-    const observer = new IntersectionObserver(async ([entry]) => {
-      if (!entry.isIntersecting || started) return;
+    let dwellTimer = 0;
+
+    async function mountViewer() {
+      if (!element || !mounted || started) return;
       started = true;
-      observer.disconnect();
       try {
         const { createStackViewer } = await import("./stackViewer");
-        if (!mounted) return;
-        viewer.current = createStackViewer(element, count, currentIndex.current,
-          (index) => radios.current[index]?.click(), () => setInteractive(false));
+        if (!mounted || !element) return;
+        viewer.current = createStackViewer(
+          element,
+          count,
+          currentIndex.current,
+          (index) => radios.current[index]?.click(),
+          () => setInteractive(false)
+        );
         setInteractive(true);
       } catch {
         // The native category controls and diagram also work without WebGL.
       }
-    });
+    }
+
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (!entry?.isIntersecting) {
+          window.clearTimeout(dwellTimer);
+          return;
+        }
+        if (started) return;
+        window.clearTimeout(dwellTimer);
+        dwellTimer = window.setTimeout(() => {
+          observer.disconnect();
+          void mountViewer();
+        }, 220);
+      },
+      { threshold: 0.15 }
+    );
     observer.observe(element);
     return () => {
       mounted = false;
+      window.clearTimeout(dwellTimer);
       observer.disconnect();
       viewer.current?.dispose();
       viewer.current = null;

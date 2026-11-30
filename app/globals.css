@@ -474,7 +474,7 @@ html::-webkit-scrollbar { display: none; }
       animation-range:exit 0% exit 100%;
     }
     @keyframes section-entry {
-      from { translate:0 clamp(16px,3vw,42px); opacity:.65 }
+      from { translate:0 clamp(16px,3vw,42px); opacity:1 }
       to { translate:0 0; opacity:1 }
     }
     @keyframes hero-distance { from {translate:0 0} to {translate:0 -1.5rem} }
@@ -515,4 +515,10 @@ html :is([data-copyable], textarea, input:not([type]), input:is([type="text"], [
   -webkit-user-select: text;
   user-select: text;
   cursor: var(--cursor-text, text);
+}
+
+.page-shell > section:nth-of-type(n+2),
+footer[data-surface="dark"] {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 720px;
 }

@@ -1,6 +1,7 @@
-import ContextNavigation from "@/components/ContextNavigation";
-import PageScrollMotion from "@/components/PageScrollMotion";
-import StudioIntro from "@/components/StudioIntro";
+import {
+  DeferredResumeModal,
+  DeferredShellFeatures,
+} from "@/components/DeferredOverlays";
 import AnimatedBackground from "@/components/AnimatedBackground";
 import Certificates from "@/components/Certificates";
 import Contact from "@/components/Contact";
@@ -16,16 +17,13 @@ import Skills from "@/components/Skills";
 import SocialDeck from "@/components/SocialDeck";
 import Stats from "@/components/Stats";
 import TechMarquee from "@/components/TechMarquee";
-import ResumePasswordModal from "@/components/ResumePasswordModal";
 
 export default function Home() {
   return (
     <PremiumMotion>
-      <StudioIntro />
-      <PageScrollMotion />
+      <DeferredShellFeatures />
       <AnimatedBackground />
       <Navbar />
-      <ContextNavigation />
 
       <main className="page-shell">
         <Hero />
@@ -43,7 +41,7 @@ export default function Home() {
       </main>
 
       <Footer />
-      <ResumePasswordModal />
+      <DeferredResumeModal />
     </PremiumMotion>
   );
 }

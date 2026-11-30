@@ -12,10 +12,10 @@ export default function Hero() {
       <h1 id="hero-title" className={styles.name}><span className="sr-only">Muhammad </span><span>Arsalan</span>{" "}<span>Warsi</span></h1>
       <PhotoStage />
       <div className={styles.bottom}>
-        <div><p data-copyable className={styles.role}>Full-stack developer</p><p className={styles.summary}>Custom websites and online stores for businesses.</p></div>
+        <div><p data-copyable className={styles.role}>{siteConfig.role}</p><p className={styles.summary}>Next.js, React 19, TypeScript &amp; published npm tooling.</p></div>
         <div className={styles.actions}>
-          <a href="#projects">Selected work <ArrowDownRight /></a>
-          <ResumeButton>Résumé <ArrowUpRight /></ResumeButton>
+          <a href="#projects">Selected work <ArrowDownRight aria-hidden="true" /></a>
+          <ResumeButton ariaLabel="Résumé — open protected download terminal">Résumé <ArrowUpRight aria-hidden="true" /></ResumeButton>
         </div>
       </div>
     </section>

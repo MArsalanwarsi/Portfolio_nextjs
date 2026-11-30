@@ -115,12 +115,15 @@ export default function Contact() {
                   return (
                     <div key={link.label} className="flex min-w-0 flex-wrap items-center rounded-[8px] border border-tarmac-gray/30 bg-paddock-olive/40 transition-colors hover:border-signal-lime/60">
                       {isResume ? (
-                        <ResumeButton className="flex min-h-11 flex-1 items-center justify-between gap-3 px-3.5 text-left text-xs font-sans uppercase tracking-wider text-sage-fog transition hover:text-chalk-cream">
+                        <ResumeButton
+                          ariaLabel="Resume — open protected download terminal"
+                          className="flex min-h-11 flex-1 items-center justify-between gap-3 px-3.5 text-left text-xs font-sans uppercase tracking-wider text-sage-fog transition hover:text-chalk-cream"
+                        >
                           <span className="flex items-center gap-2.5">
                             <Icon className="size-3.5 text-signal-lime" aria-hidden="true" />
                             {link.label}
                           </span>
-                          <ArrowUpRight className="size-3.5 text-tarmac-gray" aria-hidden="true" />
+                          <ArrowUpRight className="size-3.5 text-lichen-gray" aria-hidden="true" />
                         </ResumeButton>
                       ) : (
                         <a
@@ -133,7 +136,7 @@ export default function Contact() {
                             <Icon className="size-3.5 text-signal-lime" aria-hidden="true" />
                             {link.label}
                           </span>
-                          {!isMail && !isPhone && <ArrowUpRight className="size-3.5 text-tarmac-gray" aria-hidden="true" />}
+                          {!isMail && !isPhone && <ArrowUpRight className="size-3.5 text-lichen-gray" aria-hidden="true" />}
                         </a>
                       )}
                       {(isMail || isPhone) && <CopyContact value={isMail ? siteConfig.email : siteConfig.phone} label={isMail ? "email address" : "phone number"} />}

@@ -22,31 +22,39 @@ export default function Navbar() {
   const [darkSurface, setDarkSurface] = useState(true);
 
   useEffect(() => {
-    let frame = 0;
-    const update = () => {
-      frame = 0;
-      const section = document
-        .elementFromPoint(window.innerWidth / 2, 110)
-        ?.closest<HTMLElement>("[data-surface]");
-      if (section) {
-        setDarkSurface(
-          section.dataset.surface === "dark" || section.dataset.surface === "void"
-        );
-      }
-    };
-    const schedule = () => {
-      if (!frame) frame = requestAnimationFrame(update);
-    };
-    update();
-    window.addEventListener("scroll", schedule, { passive: true });
-    window.addEventListener("resize", schedule);
-    window.addEventListener("hashchange", update);
-    return () => {
-      cancelAnimationFrame(frame);
-      window.removeEventListener("scroll", schedule);
-      window.removeEventListener("resize", schedule);
-      window.removeEventListener("hashchange", update);
-    };
+    const sections = Array.from(
+      document.querySelectorAll<HTMLElement>("[data-surface]")
+    );
+    if (sections.length === 0) return;
+
+    const visibleSurfaces = new Set<HTMLElement>();
+    const observer = new IntersectionObserver(
+      (entries) => {
+        for (const entry of entries) {
+          const el = entry.target as HTMLElement;
+          if (entry.isIntersecting) {
+            visibleSurfaces.add(el);
+          } else {
+            visibleSurfaces.delete(el);
+          }
+        }
+        if (visibleSurfaces.size > 0) {
+          const active = Array.from(visibleSurfaces).at(-1);
+          if (active) {
+            setDarkSurface(
+              active.dataset.surface === "dark" || active.dataset.surface === "void"
+            );
+          }
+        }
+      },
+      { rootMargin: "-100px 0px -85% 0px", threshold: 0 }
+    );
+
+    for (const section of sections) {
+      observer.observe(section);
+    }
+
+    return () => observer.disconnect();
   }, []);
 
   useEffect(() => {
@@ -91,8 +99,8 @@ export default function Navbar() {
           className={styles.wordmark}
           aria-label={`${siteConfig.name}, back to top`}
         >
-          <Image src="/ma-mark.webp" width={40} height={26} alt="" unoptimized />
-          <span>Arsalan</span>
+          <Image src="/ma-mark.webp" width={40} height={26} alt="" loading="eager" unoptimized />
+          <span>Arsalan</span>{" "}
           <strong>WARSI</strong>
         </a>
 
@@ -140,8 +148,8 @@ export default function Navbar() {
             className={styles.wordmark}
             aria-label={`${siteConfig.name}, home`}
           >
-            <Image src="/ma-mark.webp" width={40} height={26} alt="" unoptimized />
-            <span>Arsalan</span>
+            <Image src="/ma-mark.webp" width={40} height={26} alt="" loading="eager" unoptimized />
+            <span>Arsalan</span>{" "}
             <strong>WARSI</strong>
           </a>
           <span className={styles.micro}>

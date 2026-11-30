@@ -12,8 +12,8 @@
 .workCount { gap:.4rem }.countDivider,.toolbarHint { color:#595959 }.toolbarHint { margin-left:1rem }
 .control { display:grid;place-items:center;width:44px;height:44px;border-radius:50%;border:1px solid #969696;cursor:pointer }
 .nextControl,.control:hover { background:#2a2a2a;color:#f4f4f4 }
-.deck { position:relative; display:grid; overflow:hidden; touch-action:pan-y pinch-zoom; margin-block:clamp(1.25rem,3vw,2.75rem) }
-.cardPosition { grid-area:1 / 1; min-width:0; display:grid;pointer-events:none }
+.deck { position:relative; display:grid; overflow:hidden; contain:layout paint; touch-action:pan-y pinch-zoom; margin-block:clamp(1.25rem,3vw,2.75rem) }
+.cardPosition { grid-area:1 / 1; min-width:0; display:grid; pointer-events:none; contain:layout style }
 .projectCard {
   display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);align-items:center;gap:clamp(1.4rem,4vw,5rem);
   width:100%;text-align:left;cursor:pointer;user-select:none;pointer-events:auto;

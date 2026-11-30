@@ -142,10 +142,10 @@ export default function SocialDeck() {
                   {/* Top Bar */}
                   <div>
                     <div className="flex items-center justify-between border-b border-tarmac-gray/30 pb-3">
-                      <span className="font-mono text-[8px] tracking-[0.16em] uppercase text-tarmac-gray group-hover:text-signal-lime transition-colors">
+                      <span className="font-mono text-[8px] tracking-[0.16em] uppercase text-lichen-gray group-hover:text-signal-lime transition-colors">
                         {item.category}
                       </span>
-                      <ArrowUpRight className="size-4 text-tarmac-gray group-hover:text-signal-lime transition-colors" aria-hidden="true" />
+                      <ArrowUpRight className="size-4 text-lichen-gray group-hover:text-signal-lime transition-colors" aria-hidden="true" />
                     </div>
 
                     <div className="mt-4 flex items-center gap-2.5">
@@ -164,7 +164,7 @@ export default function SocialDeck() {
                       <span data-copyable>{item.handle}</span>
                     </p>
                     <div className="mt-2 flex items-center justify-between">
-                      <span className="font-mono text-[7.5px] uppercase tracking-widest text-tarmac-gray">
+                      <span className="font-mono text-[7.5px] uppercase tracking-widest text-lichen-gray">
                         #0{index + 1} // ACTIVE
                       </span>
                       <span className="size-1.5 rounded-full bg-signal-lime" aria-hidden="true" />

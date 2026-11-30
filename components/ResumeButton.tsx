@@ -12,7 +12,7 @@ interface ResumeButtonProps {
 export default function ResumeButton({
   children,
   className,
-  ariaLabel = "Open restricted resume download terminal",
+  ariaLabel,
 }: ResumeButtonProps) {
   return (
     <button

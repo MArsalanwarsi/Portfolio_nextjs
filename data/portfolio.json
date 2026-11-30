@@ -22,12 +22,12 @@
   "siteConfig": {
     "name": "Muhammad Arsalan Warsi",
     "shortName": "Arsalan",
-    "role": "Full Stack Developer",
-    "specialization": "MERN Stack Developer",
-    "tagline": "MERN Stack developer building scalable, secure, high-performance web applications.",
-    "description": "MERN Stack Developer with hands-on experience building scalable, secure, and high-performance web applications using React, Next.js, Redux, Node.js, Express, MongoDB, PHP, and REST APIs.",
-    "intro": "Currently working as a Teaching Intern at Aptech Learning, delivering practical training in MERN Stack, Next.js, and PHP development.",
-    "availability": "Open to work",
+    "role": "Junior Full-Stack Developer",
+    "specialization": "Next.js · React 19 · TypeScript · Node.js · Express · MongoDB",
+    "tagline": "Junior Full-Stack Developer building React 19, Next.js, Node.js, Express, and MongoDB applications and published npm tools.",
+    "description": "Full-Stack TypeScript developer building React 19, Next.js, Node.js, Express 5, and MongoDB apps and published npm tools (create-modern-mern-app, glowafter). Focused on REST APIs, JWT/cookie auth, RBAC, and Playwright testing.",
+    "intro": "Working as a Teaching Associate (MERN & Next.js) at Aptech Learning (Shahrah-e-Faisal), assisting student cohorts across MongoDB, Express.js, React, Node.js, Next.js, TypeScript, JWT/HTTP-only cookie auth, RBAC, and REST APIs.",
+    "availability": "Open to work · Remote / Full-Time",
     "location": "Karachi, Pakistan",
     "website": "https://arsalanwarsi.vercel.app/",
     "phone": "+923150207265",
@@ -43,14 +43,14 @@
       "initials": "AW"
     },
     "heroCard": {
-      "eyebrow": "Software engineer profile",
-      "title": "Secure MERN products with practical teaching experience.",
-      "description": "React, Next.js, Redux, Node.js, Express, MongoDB, PHP, JWT, cookies, OTP, REST APIs, and deployment-ready product UI."
+      "eyebrow": "Junior Full-Stack Developer",
+      "title": "Next.js, React 19, TypeScript & published npm tooling.",
+      "description": "26,600+ npm downloads on create-modern-mern-app, glowafter view-transition engine, Aptech Teaching Associate, and 1st Position at Techwiz 7."
     },
     "focusAreas": [
-      "MERN Stack training",
-      "Secure APIs & auth",
-      "Production UI"
+      "Next.js & React 19",
+      "Open-source npm tooling",
+      "JWT / RBAC & Playwright"
     ],
     "heroMetrics": [
       {
@@ -62,8 +62,8 @@
         "label": "Skills & tools"
       },
       {
-        "value": "25",
-        "label": "Public repos"
+        "value": "26K+",
+        "label": "npm downloads"
       }
     ],
     "repositories": [
@@ -213,12 +213,12 @@
         "eyebrow": "About",
         "title": "Building products with",
         "accent": "clarity.",
-        "description": "Clean UI, readable architecture, secure authentication, practical APIs, and smooth user experiences."
+        "description": "TypeScript full-stack apps, published npm tooling, REST APIs, JWT/cookie auth, RBAC, and Playwright testing."
       },
       "intro": {
         "badge": "About me",
-        "headline": "I'm Muhammad Arsalan Warsi, a MERN Stack developer working across React, Next.js, Redux, Node.js, Express, MongoDB, PHP, and REST APIs.",
-        "description": "My CV focuses on scalable, secure, high-performance web applications, authentication systems, clean architecture, performance optimization, and real-world problem solving."
+        "headline": "Full-Stack TypeScript developer building React 19, Next.js, Node.js, Express, and MongoDB apps and published npm tools (create-modern-mern-app, glowafter).",
+        "description": "Focused on REST APIs, JWT/cookie authentication, RBAC route protection, clean architecture, and automated Playwright & unit testing."
       },
       "highlights": [
         {
@@ -251,36 +251,24 @@
       },
       "items": [
         {
-          "role": "Teaching Associate",
+          "role": "Teaching Associate (MERN & Next.js)",
           "company": "Aptech Learning",
-          "location": "Shahrah-e-Faisal",
+          "location": "Shahrah-e-Faisal, Karachi",
           "period": "Dec 2025 - Present",
           "description": [
-            "Deliver hands-on training in MERN Stack, Next.js, and Javascript development.",
-            "Teach authentication systems including JWT, cookies, and OTP verification.",
-            "Assist students in debugging, project structuring, best coding practices, and real-world full-stack workflows."
+            "Assist student cohorts in building full-stack projects using MongoDB, Express.js, React, Node.js, Next.js, and TypeScript.",
+            "Guide learners in implementing JWT and HTTP-only cookie authentication, RBAC route protection, and email OTP verification.",
+            "Lead weekly code reviews and debugging sessions covering MVC backend structure, REST API error handling, and Git workflows."
           ],
           "skills": [
-            "MERN Stack",
+            "MongoDB",
+            "Express.js",
+            "React",
+            "Node.js",
             "Next.js",
-            "Javascript",
-            "JWT",
-            "OTP"
-          ]
-        },
-        {
-          "role": "Computer Teacher",
-          "company": "Boston Grammar School",
-          "location": "",
-          "period": "Aug 2025 - Dec 2025",
-          "description": [
-            "Taught computer fundamentals and programming basics to Grades 3-10.",
-            "Designed engaging lessons, improved student participation, and strengthened digital literacy and logical thinking."
-          ],
-          "skills": [
-            "Computing",
-            "Programming",
-            "Digital literacy"
+            "TypeScript",
+            "JWT & RBAC",
+            "OTP Auth"
           ]
         }
       ]
@@ -290,31 +278,31 @@
         "eyebrow": "Education",
         "title": "Academic",
         "accent": "path.",
-        "description": "Formal education and long-term technical training from the CV."
+        "description": "Formal software engineering diploma and commerce degree."
       },
       "items": [
         {
-          "degree": "ACCP Computer Science",
-          "institution": "Aptech",
-          "period": "2023 - 2026",
-          "result": "In progress",
-          "description": "Professional computer science training focused on web development, programming, databases, and full-stack project work.",
+          "degree": "ACCP Software Engineering Diploma",
+          "institution": "Aptech Learning, Karachi",
+          "period": "Sep 2023 - Sep 2026",
+          "result": "Completed",
+          "description": "Comprehensive three-year software engineering program spanning full-stack TypeScript/MERN development, relational and NoSQL databases, MVC APIs, and 3D interactive software.",
           "highlights": [
-            "MERN Stack",
-            "PHP development",
-            "Database fundamentals"
+            "MERN & Next.js",
+            "TypeScript & MVC",
+            "1st Position Techwiz 7"
           ]
         },
         {
-          "degree": "Bachelor of Commerce",
+          "degree": "Bachelor of Commerce (B.Com)",
           "institution": "University of Karachi",
-          "period": "2023",
+          "period": "Jul 2023",
           "result": "1st Division",
-          "description": "Commerce degree with business, accounting, and analytical foundations that support product and client-facing work.",
+          "description": "Commerce degree with business, accounting, and analytical foundations that support product strategy, commerce logic, and client engineering work.",
           "highlights": [
-            "Commerce",
-            "Business foundations",
-            "Analytical thinking"
+            "1st Division",
+            "Business Foundations",
+            "Analytical Thinking"
           ]
         }
       ]
@@ -373,8 +361,8 @@
           "category": "frontend"
         },
         {
-          "name": "jQuery",
-          "icon": "Code2",
+          "name": "Vite",
+          "icon": "Zap",
           "category": "frontend"
         },
         {
@@ -458,8 +446,8 @@
           "category": "frontend"
         },
         {
-          "name": "Swiper",
-          "icon": "PanelsTopLeft",
+          "name": "TanStack Table",
+          "icon": "Table",
           "category": "frontend"
         },
         {
@@ -528,8 +516,8 @@
           "category": "backend"
         },
         {
-          "name": "API Routing",
-          "icon": "Route",
+          "name": "RBAC",
+          "icon": "ShieldCheck",
           "category": "backend"
         },
         {
@@ -568,8 +556,8 @@
           "category": "backend"
         },
         {
-          "name": "Server Logic",
-          "icon": "ServerCog",
+          "name": "bcrypt",
+          "icon": "LockKeyhole",
           "category": "backend"
         },
         {
@@ -628,8 +616,8 @@
           "category": "tools"
         },
         {
-          "name": "JSON",
-          "icon": "Braces",
+          "name": "Playwright",
+          "icon": "TestTubeDiagonal",
           "category": "tools"
         },
         {
@@ -648,13 +636,13 @@
           "category": "tools"
         },
         {
-          "name": "Vercel Analytics",
-          "icon": "MonitorCog",
+          "name": "GitHub Actions",
+          "icon": "Workflow",
           "category": "tools"
         },
         {
-          "name": "Netlify",
-          "icon": "CloudUpload",
+          "name": "Unit Testing",
+          "icon": "TestTubeDiagonal",
           "category": "tools"
         },
         {
@@ -668,8 +656,8 @@
           "category": "tools"
         },
         {
-          "name": "WhatsApp Integration",
-          "icon": "Plug",
+          "name": "Multer",
+          "icon": "CloudUpload",
           "category": "tools"
         },
         {
@@ -713,6 +701,187 @@
       ],
       "items": [
         {
+          "title": "Create Modern MERN App",
+          "label": "Open-Source npm CLI",
+          "description": "Interactive npm CLI (v3.0.8) with 26,600+ downloads generating typed MERN monorepos with React 19 Compiler, Express 5, RBAC, and shadcn/ui.",
+          "longDescription": "Shipped an interactive npm CLI (npx create-modern-mern-app@latest) with 26,600+ npm downloads that generates typed MERN monorepos using React 19 Compiler, Express 5, Vite, and code-split routes. Engineered one-command auth provisioning (HTTP-only cookies, Bearer JWT, bcryptjs, Admin/Member RBAC guards, Helmet, CORS, rate limiting) and a companion Next.js docs site with offline shadcn/ui blocks.",
+          "techStack": [
+            "Next.js",
+            "TypeScript",
+            "Node.js",
+            "React 19",
+            "Express 5",
+            "Vite",
+            "MongoDB",
+            "Tailwind CSS v4",
+            "shadcn/ui",
+            "TanStack Table"
+          ],
+          "tools": [
+            "npm",
+            "Recharts",
+            "RBAC",
+            "Helmet",
+            "Vercel"
+          ],
+          "features": [
+            "Interactive npm CLI (v3.0.8) generating typed React 19 Compiler + Express 5 + Vite monorepos",
+            "One-command HTTP-only cookies, Bearer JWT, bcryptjs, Admin/Member RBAC, Helmet & rate limiting",
+            "Companion Next.js docs site and bundled offline shadcn/ui blocks pre-wired with Recharts & TanStack Table"
+          ],
+          "outcome": "26,600+ npm downloads empowering teams to scaffold secure, production-ready TypeScript MERN applications in seconds.",
+          "github": "https://github.com/MArsalanwarsi/create-modern-mern-app",
+          "live": "https://create-modern-mern-app.vercel.app/",
+          "accent": "#10b981",
+          "surface": "linear-gradient(135deg, #10b981 0%, #064e3b 50%, #050505 100%)",
+          "images": [
+            {
+              "src": "/projects/mern-cli-preview.svg",
+              "alt": "Create Modern MERN App CLI terminal workflow preview",
+              "caption": "CLI generator"
+            },
+            {
+              "src": "/projects/mern-cli-detail.svg",
+              "alt": "Create Modern MERN App architecture decomposition preview",
+              "caption": "MERN architecture"
+            }
+          ]
+        },
+        {
+          "title": "GlowAfter Theme Engine",
+          "label": "React Animation Library",
+          "description": "Zero-dependency React theme-transition package (800+ npm downloads) with 17 procedural SVG vector transitions and automatic GSAP fallback.",
+          "longDescription": "Authored a zero-dependency React theme-transition package (800+ npm downloads) supporting Next.js, Vite, Remix, and Astro via Chromium's View Transitions API with an automatic GSAP canvas fallback for Safari and Firefox. Includes 17 procedural SVG vector transitions (Voronoi fractures, ink blooms, sinusoidal tides), a custom transparent GIF alpha-mask engine, and automated regression CI.",
+          "techStack": [
+            "Next.js",
+            "TypeScript",
+            "React 19",
+            "View Transitions API",
+            "GSAP",
+            "Playwright",
+            "GitHub Actions"
+          ],
+          "tools": [
+            "Playwright",
+            "Unit Testing",
+            "GitHub Actions",
+            "npm",
+            "Vercel"
+          ],
+          "features": [
+            "17 procedural SVG transitions, custom transparent GIF alpha-mask engine, and mobile touch-origin tracking",
+            "Automatic GSAP canvas fallback for Safari & Firefox alongside Chromium View Transitions API",
+            "Automated in GitHub Actions with 1,621 unit tests and 58 cross-viewport Playwright E2E tests"
+          ],
+          "outcome": "Production-tested open-source React library (800+ npm downloads) verified across 1,679 automated tests and Next.js playground.",
+          "github": "https://github.com/MArsalanwarsi/glowafter",
+          "live": "https://glowafter.vercel.app/",
+          "accent": "#6366f1",
+          "surface": "linear-gradient(135deg, #6366f1 0%, #1e1b4b 55%, #050505 100%)",
+          "images": [
+            {
+              "src": "/projects/glowafter-preview.svg",
+              "alt": "GlowAfter theme transition engine dashboard preview",
+              "caption": "Theme transition engine"
+            },
+            {
+              "src": "/projects/glowafter-detail.svg",
+              "alt": "GlowAfter circular ripple transition detail preview",
+              "caption": "Ripple physics"
+            }
+          ]
+        },
+        {
+          "title": "ThriftShoewear Commerce Platform",
+          "label": "E-Commerce Store & Admin",
+          "description": "Next.js & React 19 storefront and companion admin portal featuring drop-based catalogs, multi-facet filtering, Chart.js analytics, and Cloudinary/Multer uploads.",
+          "longDescription": "Developed and deployed a Next.js storefront (thriftshoewear.vercel.app) for curated footwear, bags, apparel, and accessories with SEO-friendly product pages, drop-based catalogs, multi-facet filtering, cart/checkout flows, and persistent wishlists, paired with a companion admin portal featuring Chart.js sales charts, inventory and coupon CRUD, and Cloudinary/Multer media uploads.",
+          "techStack": [
+            "Next.js",
+            "React 19",
+            "Redux Toolkit",
+            "Node.js",
+            "Express.js",
+            "MongoDB",
+            "Cloudinary",
+            "Chart.js"
+          ],
+          "tools": [
+            "Multer",
+            "Cloudinary",
+            "Redux Toolkit",
+            "Chart.js",
+            "Tailwind CSS v4"
+          ],
+          "features": [
+            "SEO-friendly Next.js storefront with drop catalogs, multi-facet filtering, and persistent wishlists",
+            "Companion admin portal (thriftshoewear-dashboard) with Chart.js sales charts and order tracking",
+            "Inventory and coupon CRUD backed by Cloudinary & Multer media pipelines"
+          ],
+          "outcome": "Production e-commerce platform uniting high-conversion customer browsing with full admin inventory and media operations.",
+          "github": "https://github.com/MArsalanwarsi/thriftshoewear-dashboard",
+          "live": "https://thriftshoewear.vercel.app/",
+          "accent": "#7c3aed",
+          "surface": "linear-gradient(135deg, #7c3aed 0%, #be123c 42%, #100710 100%)",
+          "images": [
+            {
+              "src": "/projects/thrift-dashboard.svg",
+              "alt": "ThriftShoewear dashboard analytics screen preview",
+              "caption": "Revenue overview"
+            },
+            {
+              "src": "/projects/thrift-products.svg",
+              "alt": "ThriftShoewear dashboard product management preview",
+              "caption": "Product table"
+            }
+          ]
+        },
+        {
+          "title": "Fitness Tracker Application",
+          "label": "AI Workout & Nutrition App",
+          "description": "Full-stack AI workout and nutrition tracker integrating Google Gemini API, JWT, HTTP-only cookies, Nodemailer OTP, and Redux Toolkit.",
+          "longDescription": "Built a workout and nutrition tracker integrating Google Gemini API for tailored recommendations, secured with JWT, HTTP-only cookies, and Nodemailer email OTP verification. Server-side Express payload validation and Redux Toolkit caching block malformed writes and keep responsive shadcn/ui forms fast.",
+          "techStack": [
+            "React",
+            "Redux Toolkit",
+            "shadcn/ui",
+            "Node.js",
+            "Express.js",
+            "MongoDB",
+            "Gemini API",
+            "Nodemailer"
+          ],
+          "tools": [
+            "Gemini API",
+            "Nodemailer",
+            "JWT",
+            "MongoDB",
+            "shadcn/ui"
+          ],
+          "features": [
+            "Google Gemini API integration for personalized fitness & meal recommendations",
+            "JWT, HTTP-only cookies, and Nodemailer email OTP verification workflows",
+            "Server-side Express payload validation and Redux Toolkit state caching across responsive shadcn/ui forms"
+          ],
+          "outcome": "Fast, validated full-stack wellness tracking protecting against malformed writes while delivering tailored AI coaching.",
+          "github": "https://github.com/MArsalanwarsi/fitness-tracker-React",
+          "live": "https://fitness-tracker-react-seven.vercel.app/",
+          "accent": "#a855f7",
+          "surface": "linear-gradient(135deg, #a855f7 0%, #4c1d95 54%, #100710 100%)",
+          "images": [
+            {
+              "src": "/projects/fitness-dashboard.svg",
+              "alt": "Fitness Tracker analytics dashboard preview",
+              "caption": "Progress dashboard"
+            },
+            {
+              "src": "/projects/fitness-ai.svg",
+              "alt": "Fitness Tracker AI assistant preview",
+              "caption": "AI assistant"
+            }
+          ]
+        },
+        {
           "title": "GrowthRadar AI",
           "label": "AI SaaS Platform",
           "description": "Full-stack competitor intelligence and social analytics platform with AI recommendations, real-time signals, and dashboard workflows.",
@@ -754,93 +923,6 @@
               "src": "/projects/growthradar-signals.svg",
               "alt": "GrowthRadar AI live signals and recommendation preview",
               "caption": "Live signals"
-            }
-          ]
-        },
-        {
-          "title": "Fitness Tracker Application",
-          "label": "AI Product Build",
-          "description": "MERN Stack fitness tracking system with JWT authentication, cookie-based sessions, OTP verification, Gemini recommendations, validation, and responsive ShadCN UI.",
-          "longDescription": "Fitness Tracker is a full-stack MERN application from the CV with JWT authentication, cookie-based session management, Nodemailer OTP verification, REST APIs for users and workouts, Google Gemini recommendations, strong validation, and React + Redux + ShadCN UI.",
-          "techStack": [
-            "React",
-            "Redux Toolkit",
-            "Node.js",
-            "Express.js",
-            "MongoDB",
-            "Gemini API",
-            "ShadCN UI",
-            "Nodemailer"
-          ],
-          "tools": [
-            "Gemini API",
-            "Nodemailer",
-            "Redux DevTools",
-            "MongoDB",
-            "ShadCN UI"
-          ],
-          "features": [
-            "JWT authentication and cookie-based session management",
-            "OTP verification with Nodemailer and Google Gemini recommendations",
-            "Strong validation that reduced invalid data submissions by 40%"
-          ],
-          "outcome": "A responsive full-stack fitness tracker with stronger security, intelligent recommendations, and 30% better responsiveness noted in the CV.",
-          "github": "https://github.com/MArsalanwarsi/fitness-tracker-React",
-          "live": "https://fitness-tracker-react-seven.vercel.app/",
-          "accent": "#a855f7",
-          "surface": "linear-gradient(135deg, #a855f7 0%, #4c1d95 54%, #100710 100%)",
-          "images": [
-            {
-              "src": "/projects/fitness-dashboard.svg",
-              "alt": "Fitness Tracker analytics dashboard preview",
-              "caption": "Progress dashboard"
-            },
-            {
-              "src": "/projects/fitness-ai.svg",
-              "alt": "Fitness Tracker AI assistant preview",
-              "caption": "AI assistant"
-            }
-          ]
-        },
-        {
-          "title": "Sustainable Living",
-          "label": "Carbon Tracker App",
-          "description": "Flutter mobile app for tracking daily CO2 emissions, lifestyle carbon logs, analytics, and eco-friendly recommendations.",
-          "longDescription": "Sustainable Living is an eco-focused carbon tracker app that helps users understand environmental impact, break down daily emissions, and adopt greener habits.",
-          "techStack": [
-            "Flutter",
-            "Dart",
-            "Provider",
-            "Firebase",
-            "Local DB",
-            "Charts"
-          ],
-          "tools": [
-            "Flutter SDK",
-            "Firebase",
-            "fl_chart",
-            "GitHub"
-          ],
-          "features": [
-            "Daily CO2 emission tracking",
-            "Travel, energy, and lifestyle logs",
-            "Graphs, insights, and eco tips"
-          ],
-          "outcome": "A mobile-first sustainability app for carbon tracking, habit feedback, and cleaner daily choices.",
-          "github": "https://github.com/MArsalanwarsi/sustainable_living",
-          "live": "#",
-          "accent": "#10b981",
-          "surface": "linear-gradient(135deg, #10b981 0%, #581c87 48%, #100710 100%)",
-          "images": [
-            {
-              "src": "/projects/sustainable-dashboard.svg",
-              "alt": "Sustainable Living carbon tracker dashboard preview",
-              "caption": "Carbon dashboard"
-            },
-            {
-              "src": "/projects/sustainable-insights.svg",
-              "alt": "Sustainable Living eco insights and recommendations preview",
-              "caption": "Eco insights"
             }
           ]
         },
@@ -891,49 +973,44 @@
           ]
         },
         {
-          "title": "ThriftShoewear Commerce Platform",
-          "label": "Private Commerce Stack",
-          "description": "Full e-commerce stack with private storefront and backend repos plus a public admin dashboard for products, orders, users, coupons, reviews, wishlist, cart, payments, and shipments.",
-          "longDescription": "ThriftShoewear combines a React storefront, React/Vite admin dashboard, and Express/MongoDB backend with authentication, site settings, product operations, checkout workflows, reviews, coupons, payments, shipments, and production security middleware.",
+          "title": "Sustainable Living",
+          "label": "Carbon Tracker App",
+          "description": "Flutter mobile app for tracking daily CO2 emissions, lifestyle carbon logs, analytics, and eco-friendly recommendations.",
+          "longDescription": "Sustainable Living is an eco-focused carbon tracker app that helps users understand environmental impact, break down daily emissions, and adopt greener habits.",
           "techStack": [
-            "React 19",
-            "Vite 8",
-            "Node.js",
-            "Express 5",
-            "MongoDB",
-            "Mongoose",
-            "Redux Toolkit",
-            "Tailwind CSS 4"
+            "Flutter",
+            "Dart",
+            "Provider",
+            "Firebase",
+            "Local DB",
+            "Charts"
           ],
           "tools": [
-            "React Bootstrap",
-            "Redux Toolkit",
-            "Radix UI",
-            "Redis",
-            "Helmet",
-            "Nodemailer",
-            "Oxlint"
+            "Flutter SDK",
+            "Firebase",
+            "fl_chart",
+            "GitHub"
           ],
           "features": [
-            "Auth, email verification, password reset, and super-admin seeding",
-            "Products, categories, cart, wishlist, coupons, orders, payments, and shipments",
-            "Security middleware with CORS, Helmet, rate limits, sanitization, compression, and HPP protection"
+            "Daily CO2 emission tracking",
+            "Travel, energy, and lifestyle logs",
+            "Graphs, insights, and eco tips"
           ],
-          "outcome": "A private full-stack commerce system with customer storefront, admin operations, and a hardened Express API.",
-          "github": "https://github.com/MArsalanwarsi/thriftshoewear-dashboard",
-          "live": "https://thriftshoewear-dashboard.vercel.app/",
-          "accent": "#7c3aed",
-          "surface": "linear-gradient(135deg, #7c3aed 0%, #be123c 42%, #100710 100%)",
+          "outcome": "A mobile-first sustainability app for carbon tracking, habit feedback, and cleaner daily choices.",
+          "github": "https://github.com/MArsalanwarsi/sustainable_living",
+          "live": "#",
+          "accent": "#10b981",
+          "surface": "linear-gradient(135deg, #10b981 0%, #581c87 48%, #100710 100%)",
           "images": [
             {
-              "src": "/projects/thrift-dashboard.svg",
-              "alt": "ThriftShoewear dashboard analytics screen preview",
-              "caption": "Revenue overview"
+              "src": "/projects/sustainable-dashboard.svg",
+              "alt": "Sustainable Living carbon tracker dashboard preview",
+              "caption": "Carbon dashboard"
             },
             {
-              "src": "/projects/thrift-products.svg",
-              "alt": "ThriftShoewear dashboard product management preview",
-              "caption": "Product table"
+              "src": "/projects/sustainable-insights.svg",
+              "alt": "Sustainable Living eco insights and recommendations preview",
+              "caption": "Eco insights"
             }
           ]
         },
@@ -1060,90 +1137,6 @@
               "src": "/projects/medicos-admin.svg",
               "alt": "K-Medicos drug store admin panel preview",
               "caption": "Admin panel"
-            }
-          ]
-        },
-        {
-          "title": "GlowAfter Theme Engine",
-          "label": "React & Tailwind Tool",
-          "description": "Smooth, seamless view-transition theme engine for React 19 and Tailwind CSS with circular reveal physics and zero layout shifts.",
-          "longDescription": "GlowAfter is an ergonomic React component and utility library that unlocks native View Transition API ripple effects for dark/light mode switching in Next.js and Vite applications without layout jumps.",
-          "techStack": [
-            "React 19",
-            "TypeScript",
-            "Tailwind CSS",
-            "View Transitions",
-            "Vite"
-          ],
-          "tools": [
-            "TypeScript",
-            "npm",
-            "Vercel",
-            "GitHub"
-          ],
-          "features": [
-            "Circular ripple theme transition using native View Transitions API",
-            "Custom easing curves, duration controls, and click origin positioning",
-            "Zero layout shift with automatic hydration and dark mode class sync"
-          ],
-          "outcome": "A published, reusable React library enabling modern, Apple-grade dark mode animations in one line of code.",
-          "github": "https://github.com/MArsalanwarsi/glowafter",
-          "live": "https://glowafter.vercel.app/",
-          "accent": "#6366f1",
-          "surface": "linear-gradient(135deg, #6366f1 0%, #1e1b4b 55%, #050505 100%)",
-          "images": [
-            {
-              "src": "/projects/glowafter-preview.svg",
-              "alt": "GlowAfter theme transition engine dashboard preview",
-              "caption": "Theme transition engine"
-            },
-            {
-              "src": "/projects/glowafter-detail.svg",
-              "alt": "GlowAfter circular ripple transition detail preview",
-              "caption": "Ripple physics"
-            }
-          ]
-        },
-        {
-          "title": "Create Modern MERN App",
-          "label": "Developer CLI Tool",
-          "description": "Interactive CLI scaffolding utility that bootstraps production-grade MERN stack applications with TypeScript, security middleware, and modern React.",
-          "longDescription": "Create Modern MERN App is an npm CLI generator designed to streamline full-stack bootstrapping. It automates Express 5 backend setup, MongoDB schemas, JWT authentication guards, rate limiting, and React 19 frontend integration in seconds.",
-          "techStack": [
-            "Node.js",
-            "Express.js",
-            "React 19",
-            "MongoDB",
-            "TypeScript",
-            "Commander"
-          ],
-          "tools": [
-            "npm",
-            "Commander.js",
-            "Inquirer",
-            "Chalk",
-            "Vercel"
-          ],
-          "features": [
-            "Interactive terminal prompt for templates, databases, and auth configurations",
-            "Pre-configured production security headers with Helmet, CORS, and rate-limiting",
-            "Clean MVC folder architecture with TypeScript type safety across frontend and API"
-          ],
-          "outcome": "An open-source developer productivity tool that eliminates repetitive boilerplate and enforces scalable enterprise standards.",
-          "github": "https://github.com/MArsalanwarsi/create-modern-mern-app",
-          "live": "https://create-modern-mern-app.vercel.app",
-          "accent": "#10b981",
-          "surface": "linear-gradient(135deg, #10b981 0%, #064e3b 50%, #050505 100%)",
-          "images": [
-            {
-              "src": "/projects/mern-cli-preview.svg",
-              "alt": "Create Modern MERN App CLI terminal workflow preview",
-              "caption": "CLI generator"
-            },
-            {
-              "src": "/projects/mern-cli-detail.svg",
-              "alt": "Create Modern MERN App architecture decomposition preview",
-              "caption": "MERN architecture"
             }
           ]
         },
@@ -1354,7 +1347,7 @@
         },
         {
           "title": "Unity Game Engine Mechanics",
-          "label": "Interactive 3D Prototype",
+          "label": "1st Position Techwiz 7 · Unity 3D",
           "description": "Interactive 3D gameplay prototype developed in Unity and C#, featuring Rigidbody physics simulations, character movement controllers, and collision logic.",
           "longDescription": "Unity Game Engine Mechanics is an interactive mechanics demonstration showcasing 3D physics, custom C# scripts for kinematic movement, jump curves, obstacle collision triggers, and real-time particle effects in Unity.",
           "techStack": [
@@ -1375,7 +1368,7 @@
             "Physics-based interaction triggers, dynamic obstacles, and collectible mechanics",
             "Optimized frame rates maintaining a consistent 60 FPS under active physics load"
           ],
-          "outcome": "A validated gameplay mechanics foundation showcasing object-oriented C# architecture in game environments.",
+          "outcome": "1st Position globally in the Unity Game Foundry track at Techwiz 7 — The World Tech Championship (Team SFC-Assassins).",
           "github": "https://github.com/MArsalanwarsi/mygame",
           "live": "#",
           "accent": "#06b6d4",
@@ -1480,51 +1473,51 @@
     "certificates": {
       "header": {
         "eyebrow": "Recognition",
-        "title": "Certificates &",
-        "accent": "awards."
+        "title": "Awards &",
+        "accent": "certifications."
       },
       "items": [
+        {
+          "title": "1st Position — Techwiz 7 (World Tech Championship)",
+          "issuer": "Aptech Shahrah-e-Faisal",
+          "date": "Nov 2026",
+          "description": "1st Position in Unity Game Foundry at Techwiz 7 — The World Tech Championship, representing team SFC-Assassins.",
+          "icon": "Award"
+        },
+        {
+          "title": "AI Fluency: Framework & Foundations",
+          "issuer": "Anthropic",
+          "date": "Nov 2026",
+          "description": "Credential covering Anthropic's AI fluency framework, structured reasoning, and applied AI workflows.",
+          "icon": "Star"
+        },
+        {
+          "title": "Aptech Ambassador Award",
+          "issuer": "Aptech Learning",
+          "date": "May 2025",
+          "description": "Awarded by Aptech Learning for student mentorship, technical leadership, and community excellence.",
+          "icon": "Award"
+        },
+        {
+          "title": "Back-End & Front-End Development",
+          "issuer": "Meta",
+          "date": "Jun 2024",
+          "description": "Meta professional development training covering both modern front-end interfaces and server-side back-end engineering.",
+          "icon": "Globe"
+        },
         {
           "title": "Introduction to Front-End Development",
           "issuer": "Meta",
           "date": "Nov 2024",
-          "description": "Certificate covering front-end development foundations from Meta.",
+          "description": "Certificate covering responsive UI engineering and front-end development foundations from Meta.",
           "icon": "Globe"
         },
         {
           "title": "Introduction to Back-End Development",
           "issuer": "Meta",
           "date": "Nov 2024",
-          "description": "Certificate covering back-end development foundations from Meta.",
+          "description": "Certificate covering HTTP, server architecture, and back-end development foundations from Meta.",
           "icon": "Layers"
-        },
-        {
-          "title": "M.S Office",
-          "issuer": "Aptech",
-          "date": "Dec 2023",
-          "description": "Certificate covering Microsoft Office productivity tools.",
-          "icon": "FileCode"
-        },
-        {
-          "title": "Amazon FBA",
-          "issuer": "Enablers",
-          "date": "Dec 2023",
-          "description": "Certificate covering Amazon FBA fundamentals and marketplace operations.",
-          "icon": "Award"
-        },
-        {
-          "title": "Visual Designing Course",
-          "issuer": "Techzone",
-          "date": "Dec 2020",
-          "description": "Certificate covering visual design foundations.",
-          "icon": "Star"
-        },
-        {
-          "title": "Aptech Ambassador",
-          "issuer": "Aptech",
-          "date": "May 2025",
-          "description": "Award listed in the CV.",
-          "icon": "Award"
         }
       ]
     },
@@ -1537,15 +1530,15 @@
       },
       "items": [
         {
-          "value": 8,
+          "value": 18,
           "suffix": "",
           "label": "Selected projects",
           "icon": "FolderGit2"
         },
         {
-          "value": 25,
-          "suffix": "",
-          "label": "Public repos",
+          "value": 26,
+          "suffix": "K+",
+          "label": "npm CLI downloads",
           "icon": "Briefcase"
         },
         {
@@ -1557,7 +1550,7 @@
         {
           "value": 6,
           "suffix": "",
-          "label": "Certificates & awards",
+          "label": "Awards & certs",
           "icon": "Award"
         }
       ]

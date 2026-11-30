@@ -5,18 +5,18 @@ import sharp from 'sharp';
 const publicDir = path.resolve('public', 'projects');
 const screenshotsDir = path.join(publicDir, 'screenshots');
 
-async function optimizeToPngBase64(inputPath, width = 1200, height = 760) {
+async function optimizeToWebpBase64(inputPath, width = 960, height = 608) {
   if (!fs.existsSync(inputPath)) {
     return null;
   }
   const buffer = await sharp(inputPath)
     .resize(width, height, { fit: 'cover', position: 'top' })
-    .png({ quality: 82, compressionLevel: 8 })
+    .webp({ quality: 78, effort: 5 })
     .toBuffer();
   return buffer.toString('base64');
 }
 
-function createBrowserSvg(title, desc, url, base64Png, accentColor = '#3b82f6') {
+function createBrowserSvg(title, desc, url, base64Webp, accentColor = '#3b82f6') {
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" width="1200" height="760" role="img" aria-labelledby="title desc">
   <title id="title">${title}</title>
   <desc id="desc">${desc}</desc>
@@ -31,7 +31,7 @@ function createBrowserSvg(title, desc, url, base64Png, accentColor = '#3b82f6') 
   </defs>
   <rect width="1200" height="760" fill="#0d0d0f"/>
   <g clip-path="url(#viewportClip)">
-    <image href="data:image/png;base64,${base64Png}" x="0" y="52" width="1200" height="708" preserveAspectRatio="xMidYMid slice"/>
+    <image href="data:image/webp;base64,${base64Webp}" x="0" y="52" width="1200" height="708" preserveAspectRatio="xMidYMid slice"/>
   </g>
   <!-- Browser Chrome Top Bar -->
   <rect width="1200" height="52" fill="url(#headerGrad)"/>
@@ -54,15 +54,15 @@ async function main() {
   console.log('Generating authentic project preview SVGs...');
 
   // 1. GlowAfter Theme Engine
-  const glowPng = await optimizeToPngBase64(path.join(screenshotsDir, 'glowafter.png'));
-  if (glowPng) {
+  const glowWebp = await optimizeToWebpBase64(path.join(screenshotsDir, 'glowafter.png'));
+  if (glowWebp) {
     fs.writeFileSync(
       path.join(publicDir, 'glowafter-preview.svg'),
       createBrowserSvg(
         'GlowAfter Theme Engine',
         'Next.js & Tailwind CSS theme transition engine with nature-inspired reveal animations',
         'glowafter.vercel.app',
-        glowPng,
+        glowWebp,
         '#d4ff00'
       )
     );
@@ -70,15 +70,15 @@ async function main() {
   }
 
   // GrowthRadar AI (Real Live Screenshot)
-  const growthPng = await optimizeToPngBase64(path.join(screenshotsDir, 'growthradar.png'));
-  if (growthPng) {
+  const growthWebp = await optimizeToWebpBase64(path.join(screenshotsDir, 'growthradar.png'));
+  if (growthWebp) {
     fs.writeFileSync(
       path.join(publicDir, 'growthradar-dashboard.svg'),
       createBrowserSvg(
         'GrowthRadar AI Command Center',
         'Premium competitor intelligence dashboard with analytics, growth score, and campaign signals',
         'growth-ai-eight.vercel.app',
-        growthPng,
+        growthWebp,
         '#a855f7'
       )
     );
@@ -86,15 +86,15 @@ async function main() {
   }
 
   // Fitness Tracker (Real Live Screenshot)
-  const fitnessPng = await optimizeToPngBase64(path.join(screenshotsDir, 'fitness.png'));
-  if (fitnessPng) {
+  const fitnessWebp = await optimizeToWebpBase64(path.join(screenshotsDir, 'fitness.png'));
+  if (fitnessWebp) {
     fs.writeFileSync(
       path.join(publicDir, 'fitness-dashboard.svg'),
       createBrowserSvg(
         'Fitness Tracker Application',
         'Workout logger, macro tracking, and personal training progress analytics',
         'fitness-tracker-react-seven.vercel.app',
-        fitnessPng,
+        fitnessWebp,
         '#22c55e'
       )
     );
@@ -102,15 +102,15 @@ async function main() {
   }
 
   // K-Medicos Medicine Store (Real Live Screenshot)
-  const medicosPng = await optimizeToPngBase64(path.join(screenshotsDir, 'k-medicos.png'));
-  if (medicosPng) {
+  const medicosWebp = await optimizeToWebpBase64(path.join(screenshotsDir, 'k-medicos.png'));
+  if (medicosWebp) {
     fs.writeFileSync(
       path.join(publicDir, 'medicos-store.svg'),
       createBrowserSvg(
         'K-Medicos Medicine Store',
         'Pharmacy web platform featuring medicine purchasing workflows and drug interaction safety checks',
         'k-medicos.free.nf',
-        medicosPng,
+        medicosWebp,
         '#0284c7'
       )
     );
@@ -163,15 +163,15 @@ async function main() {
   console.log('✓ glowafter-detail.svg written');
 
   // 2. Create Modern MERN App
-  const mernPng = await optimizeToPngBase64(path.join(screenshotsDir, 'create-modern-mern-app.png'));
-  if (mernPng) {
+  const mernWebp = await optimizeToWebpBase64(path.join(screenshotsDir, 'create-modern-mern-app.png'));
+  if (mernWebp) {
     fs.writeFileSync(
       path.join(publicDir, 'mern-cli-preview.svg'),
       createBrowserSvg(
         'Create Modern MERN App',
         'Official npm package documentation and quickstart generator for enterprise MERN stack development',
         'create-modern-mern-app.vercel.app',
-        mernPng,
+        mernWebp,
         '#00e676'
       )
     );
@@ -220,15 +220,15 @@ async function main() {
   console.log('✓ mern-cli-detail.svg written');
 
   // 3. AAtech Software Agency
-  const aatechPng = await optimizeToPngBase64(path.join(screenshotsDir, 'aatech.png'));
-  if (aatechPng) {
+  const aatechWebp = await optimizeToWebpBase64(path.join(screenshotsDir, 'aatech.png'));
+  if (aatechWebp) {
     fs.writeFileSync(
       path.join(publicDir, 'aatech-preview.svg'),
       createBrowserSvg(
         'AAtech Software Agency',
         'Official software consulting and product engineering agency storefront',
         'a-atech.vercel.app',
-        aatechPng,
+        aatechWebp,
         '#6366f1'
       )
     );
@@ -281,15 +281,15 @@ async function main() {
   console.log('✓ aatech-detail.svg written');
 
   // 4. Core PHP Admin Dashboard
-  const phpAdminPng = await optimizeToPngBase64(path.join(screenshotsDir, 'core-php-admin.png'));
-  if (phpAdminPng) {
+  const phpAdminWebp = await optimizeToWebpBase64(path.join(screenshotsDir, 'core-php-admin.png'));
+  if (phpAdminWebp) {
     fs.writeFileSync(
       path.join(publicDir, 'core-php-admin-preview.svg'),
       createBrowserSvg(
         'Core PHP Admin Panel',
         'Lightweight administrative control panel and database management suite in pure PHP & MySQL',
         'freecs9.epizy.com/core-php-admin',
-        phpAdminPng,
+        phpAdminWebp,
         '#8b5cf6'
       )
     );
@@ -367,7 +367,7 @@ async function main() {
   console.log('✓ core-php-admin-detail.svg written');
 
   // 5. Bright World Lighting Store
-  const brightPng = await optimizeToPngBase64(path.join(screenshotsDir, 'bright-world.jpg'));
+  const brightPng = await optimizeToWebpBase64(path.join(screenshotsDir, 'bright-world.jpg'));
   if (brightPng) {
     fs.writeFileSync(
       path.join(publicDir, 'bright-world-preview.svg'),
@@ -422,7 +422,7 @@ async function main() {
   console.log('✓ bright-world-detail.svg written');
 
   // 6. Master Wood Works
-  const woodBannerPng = await optimizeToPngBase64(path.join(screenshotsDir, 'woodworks-banner.webp'));
+  const woodBannerPng = await optimizeToWebpBase64(path.join(screenshotsDir, 'woodworks-banner.webp'));
   if (woodBannerPng) {
     fs.writeFileSync(
       path.join(publicDir, 'masterwood-store.svg'),
@@ -437,7 +437,7 @@ async function main() {
     console.log('✓ masterwood-store.svg written');
   }
 
-  const woodBedPng = await optimizeToPngBase64(path.join(screenshotsDir, 'woodworks-bed.jpg'));
+  const woodBedPng = await optimizeToWebpBase64(path.join(screenshotsDir, 'woodworks-bed.jpg'), 480, 500);
   if (woodBedPng) {
     fs.writeFileSync(
       path.join(publicDir, 'masterwood-inventory.svg'),
@@ -455,7 +455,7 @@ async function main() {
   <text x="90" y="125" fill="#b45309" font-family="ui-monospace,monospace" font-size="13">Handcrafted Sheesham &amp; Walnut Wood Craftsmanship</text>
   <!-- Bed Image -->
   <g clip-path="url(#bedClip)">
-    <image href="data:image/png;base64,${woodBedPng}" x="90" y="150" width="480" height="500" preserveAspectRatio="xMidYMid slice"/>
+    <image href="data:image/webp;base64,${woodBedPng}" x="90" y="150" width="480" height="500" preserveAspectRatio="xMidYMid slice"/>
   </g>
   <rect x="90" y="150" width="480" height="500" rx="12" fill="none" stroke="#78350f" stroke-width="2"/>
   <!-- Right Details -->
@@ -478,7 +478,7 @@ async function main() {
   }
 
   // 7. Plant-Based Living Portal
-  const plantProductPng = await optimizeToPngBase64(path.join(screenshotsDir, 'plant-product.jpg'));
+  const plantProductPng = await optimizeToWebpBase64(path.join(screenshotsDir, 'plant-product.jpg'));
   if (plantProductPng) {
     fs.writeFileSync(
       path.join(publicDir, 'plant-based-preview.svg'),

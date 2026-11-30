@@ -3,20 +3,21 @@
 import { useReducedMotion } from "framer-motion";
 
 const TECH_ITEMS = [
-  "NEXT.JS 16",
+  "NEXT.JS",
   "REACT 19",
   "TYPESCRIPT",
   "NODE.JS",
-  "EXPRESS",
+  "EXPRESS 5",
   "MONGODB",
   "TAILWIND CSS v4",
-  "FRAMER MOTION",
-  "POSTGRESQL",
-  "DOCKER",
+  "SHADCN/UI",
+  "GSAP",
+  "TANSTACK TABLE",
+  "VITE",
   "REDUX TOOLKIT",
-  "GIT WORKFLOWS",
-  "REST APIS",
-  "MERN ARCHITECTURE",
+  "PLAYWRIGHT",
+  "GITHUB ACTIONS",
+  "JWT & RBAC",
 ];
 
 export default function TechMarquee() {

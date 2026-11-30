@@ -180,7 +180,7 @@ export default function ResumePasswordModal() {
                 />
                 <KeyRound
                   size={16}
-                  className="pointer-events-none absolute left-3.5 top-1/2 -translate-y-1/2 text-tarmac-gray"
+                  className="pointer-events-none absolute left-3.5 top-1/2 -translate-y-1/2 text-lichen-gray"
                   aria-hidden="true"
                 />
               </div>
@@ -219,7 +219,7 @@ export default function ResumePasswordModal() {
 
           {/* Footer note */}
           <div className="mt-6 border-t border-tarmac-gray/20 pt-3 text-center">
-            <span className="font-mono text-[8px] uppercase tracking-widest text-tarmac-gray">
+            <span className="font-mono text-[8px] uppercase tracking-widest text-lichen-gray">
               Direct Binary Stream · No External Redirects · SHA-256 Protected
             </span>
           </div>
